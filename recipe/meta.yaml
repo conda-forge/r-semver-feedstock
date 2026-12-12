@@ -4,7 +4,7 @@
 
 package:
   name: r-semver
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -13,7 +13,7 @@ source:
   sha256: 8abd0e322e3d7e4e8e16f11dbb8aae96d07524466b6c0fd200acb3e9dec2fe2d
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
